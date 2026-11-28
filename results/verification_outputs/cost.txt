@@ -1,0 +1,3 @@
+official {'n': 24410.0, 'prompt': 2129778.0, 'completion': 302076.0, 'hit': 0.0, 'miss': 2129778.0} ['completion_tokens', 'completion_tokens_details', 'prompt_cache_hit_tokens', 'prompt_cache_miss_tokens', 'prompt_tokens', 'prompt_tokens_details', 'total_tokens']
+deepinfra {'n': 24537.0, 'prompt': 2140855.0, 'completion': 328225.0, 'hit': 0.0, 'miss': 0.0, 'or_cost': 0.306302} ['completion_tokens', 'completion_tokens_details', 'cost', 'cost_details', 'is_byok', 'prompt_tokens', 'prompt_tokens_details', 'total_tokens']
+official cost off-peak $0.5007  peak $1.0014

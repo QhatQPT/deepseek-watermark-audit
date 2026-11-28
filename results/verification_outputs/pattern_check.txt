@@ -1,0 +1,32 @@
+observed: {'first': 0.0174, 'repeated': 0.0971, 'pooled': 0.0587, 'top5': 0.8845, 'npos': 30.0}
+
+per configuration (1000 keys each)
+depth  mix    med_pooled  P(pooled>=obs)  med_top5  P(top5>=obs)  med_npos  P(first<=obs)
+   30  0.000      0.0002           0.002      2.19         0.468      24.0          0.704
+   30  0.020      0.0038           0.003      1.81         0.532      25.0          0.658
+   30  0.030      0.0109           0.013      1.64         0.625      25.0          0.585
+   30  0.050      0.0284           0.092      1.15         0.628      27.0          0.438
+   30  0.075      0.0623           0.558      0.75         0.308      30.0          0.210
+   30  0.100      0.1145           0.952      0.58         0.066      33.0          0.041
+   30  0.150      0.2575           1.000      0.46         0.001      37.0          0.001
+   30  0.250      0.7152           1.000      0.40         0.000      43.0          0.000
+    8  0.000     -0.0000           0.002      2.06         0.469      24.0          0.691
+    8  0.020      0.0019           0.007      2.04         0.502      24.0          0.696
+    8  0.030      0.0074           0.008      1.66         0.569      25.0          0.578
+    8  0.050      0.0197           0.044      1.33         0.661      26.0          0.506
+    8  0.075      0.0426           0.275      0.95         0.544      28.0          0.325
+    8  0.100      0.0782           0.745      0.69         0.223      31.0          0.151
+    8  0.150      0.1786           0.997      0.52         0.009      35.0          0.016
+    8  0.250      0.4864           1.000      0.42         0.000      41.0          0.000
+
+conditioned on pooled statistic within a factor of 1.25 of observed (watermark grid, mix > 0)
+  depth 30: matched sims 654 (mix values: 0.02:13, 0.03:39, 0.05:180, 0.075:322, 0.1:100)
+    (A) top-5 share >= 0.88: 0.232;  positive terms <= 30: 0.596
+    (B) first-appearance stat <= 0.0174: 0.170;  median first 0.0500, median repeated 0.0723
+    (A top-5) and (B) together: 0.037
+  depth 8: matched sims 731 (mix values: 0.02:13, 0.03:33, 0.05:92, 0.075:308, 0.1:280, 0.15:5)
+    (A) top-5 share >= 0.88: 0.250;  positive terms <= 30: 0.637
+    (B) first-appearance stat <= 0.0174: 0.190;  median first 0.0489, median repeated 0.0746
+    (A top-5) and (B) together: 0.052
+
+no-watermark reference: P(first <= obs) 0.704; P(pooled >= obs) 0.0020

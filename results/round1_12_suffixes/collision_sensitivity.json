@@ -1,0 +1,29 @@
+{
+  "description": "Idealized fixed-sequence control. Same key implies identical first 96 tokens within a prompt. All other prefixes are unique. Four prompts x 128 samples. 256 simulations per cell.",
+  "results": {
+    "keys=8,reuse_probability=1": {
+      "detection_rate_at_0.002": 1.0,
+      "median_duplicate_pairs": 4057.5
+    },
+    "keys=32,reuse_probability=1": {
+      "detection_rate_at_0.002": 1.0,
+      "median_duplicate_pairs": 1012.0
+    },
+    "keys=128,reuse_probability=1": {
+      "detection_rate_at_0.002": 1.0,
+      "median_duplicate_pairs": 254.0
+    },
+    "keys=128,reuse_probability=0.25": {
+      "detection_rate_at_0.002": 1.0,
+      "median_duplicate_pairs": 16.0
+    },
+    "keys=1024,reuse_probability=0.25": {
+      "detection_rate_at_0.002": 0.03515625,
+      "median_duplicate_pairs": 2.0
+    },
+    "keys=128,reuse_probability=0": {
+      "detection_rate_at_0.002": 0.0,
+      "median_duplicate_pairs": 0.0
+    }
+  }
+}

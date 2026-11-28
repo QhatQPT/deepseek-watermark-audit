@@ -1,0 +1,18 @@
+== 1. Frozen primary test (first appearance), exact replication
+   effect 0.00036253  p 0.2426
+   repeated condition: effect 0.00202366  p 0.0729 (frozen analysis gave no p)
+== 2. Robustness variants
+   first, 199,999 sign flips: p 0.2501
+   first, two-sided: p 0.5013
+   first, averaged over all 35 opener splits: effect -0.00004379  p 0.5332
+   both histories pooled: effect 0.00122261  p 0.0197
+   first, owl-vs-fox only: p 0.2450
+   p across the 35 individual splits: min 0.0053, median 0.5479, max 0.9416
+== 3. Per-route context dependence (does the suffix shift choices consistently across openers?)
+   official  history=0: any suffix effect p 0.0000 (effect 0.006542); non-additive part p 0.0179 (effect 0.000686)
+   official  history=1: any suffix effect p 0.0000 (effect 0.010631); non-additive part p 0.0002 (effect 0.002148)
+   deepinfra history=0: any suffix effect p 0.0001 (effect 0.004941); non-additive part p 0.4190 (effect 0.000055)
+   deepinfra history=1: any suffix effect p 0.0000 (effect 0.009349); non-additive part p 0.0016 (effect 0.001392)
+== 4. Gloaguen Red-Green statistic, official only, first appearance
+   x=fox: official S=2 p 0.9685 | deepinfra S=2 p 0.8792
+   x=owl: official S=2 p 0.9653 | deepinfra S=2 p 0.9334

@@ -1,0 +1,168 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "protocol": "teacher-forced target position; whole-vocabulary reweighting, then condition on the four response tokens; 8 samples per choice order, 32 per cell; 12 keys x 128 repetitions; local SmolLM2 tokenizer",
+  "simulations_per_configuration": 1536,
+  "per_test_alpha": 0.002,
+  "prompt_history_matches": {
+    "False": 0,
+    "True": 384
+  },
+  "cells_per_history": 384,
+  "configurations": {
+    "off": {
+      "context_first": {
+        "rate": 0.001953125,
+        "min_by_key": 0.0,
+        "max_by_key": 0.015625,
+        "effect_quantiles": [
+          -0.01300218370225695,
+          -1.3805571056551565e-05,
+          0.01261126805865576
+        ]
+      },
+      "context_history": {
+        "rate": 0.001953125,
+        "min_by_key": 0.0,
+        "max_by_key": 0.0078125,
+        "effect_quantiles": [
+          -0.013731759691995284,
+          9.361145988343107e-05,
+          0.01370884123302642
+        ]
+      }
+    },
+    "synthid_depth8": {
+      "context_first": {
+        "rate": 0.4752604166666667,
+        "min_by_key": 0.0,
+        "max_by_key": 1.0,
+        "effect_quantiles": [
+          0.09730357215518044,
+          0.15920245458209326,
+          0.20735313778831846
+        ]
+      },
+      "context_history": {
+        "rate": 0.061197916666666664,
+        "min_by_key": 0.0,
+        "max_by_key": 0.6796875,
+        "effect_quantiles": [
+          -0.19091827150375126,
+          -0.08137730189732142,
+          -0.03701736813499813
+        ]
+      }
+    },
+    "synthid_depth8_prompt_history": {
+      "context_first": {
+        "rate": 0.48046875,
+        "min_by_key": 0.0,
+        "max_by_key": 1.0,
+        "effect_quantiles": [
+          0.09712776305183532,
+          0.1591578892299107,
+          0.2054043421669612
+        ]
+      },
+      "context_history": {
+        "rate": 0.2649739583333333,
+        "min_by_key": 0.0,
+        "max_by_key": 0.9921875,
+        "effect_quantiles": [
+          0.09658162555997335,
+          0.1583761790442088,
+          0.20602913508339535
+        ]
+      }
+    },
+    "synthid_quarter": {
+      "context_first": {
+        "rate": 0.0,
+        "min_by_key": 0.0,
+        "max_by_key": 0.0,
+        "effect_quantiles": [
+          -0.016589543176075767,
+          5.32846602182751e-06,
+          0.016904861207992315
+        ]
+      },
+      "context_history": {
+        "rate": 0.009765625,
+        "min_by_key": 0.0,
+        "max_by_key": 0.0390625,
+        "effect_quantiles": [
+          -0.03154379224020337,
+          -0.011732434469556057,
+          0.006111871628534228
+        ]
+      }
+    },
+    "synthid_quarter_prompt_history": {
+      "context_first": {
+        "rate": 0.0,
+        "min_by_key": 0.0,
+        "max_by_key": 0.0,
+        "effect_quantiles": [
+          -0.016171076941111726,
+          -0.0004365709092881892,
+          0.016670287601531504
+        ]
+      },
+      "context_history": {
+        "rate": 0.0,
+        "min_by_key": 0.0,
+        "max_by_key": 0.0,
+        "effect_quantiles": [
+          -0.018146938747829855,
+          -0.0001594906761532737,
+          0.016800956120566722
+        ]
+      }
+    },
+    "kgw_bias2": {
+      "context_first": {
+        "rate": 0.0390625,
+        "min_by_key": 0.0,
+        "max_by_key": 0.40625,
+        "effect_quantiles": [
+          0.016171985202365447,
+          0.04360840812562004,
+          0.09259693206302702
+        ]
+      },
+      "context_history": {
+        "rate": 0.0032552083333333335,
+        "min_by_key": 0.0,
+        "max_by_key": 0.03125,
+        "effect_quantiles": [
+          -0.017495897081163194,
+          0.012066674610925102,
+          0.05693048144143725
+        ]
+      }
+    },
+    "kgw_bias0.5": {
+      "context_first": {
+        "rate": 0.0013020833333333333,
+        "min_by_key": 0.0,
+        "max_by_key": 0.015625,
+        "effect_quantiles": [
+          -0.01834596906389509,
+          0.001074412512400793,
+          0.017868798876565603
+        ]
+      },
+      "context_history": {
+        "rate": 0.0032552083333333335,
+        "min_by_key": 0.0,
+        "max_by_key": 0.015625,
+        "effect_quantiles": [
+          -0.017292567661830353,
+          0.0002326359824528765,
+          0.017163019331674727
+        ]
+      }
+    }
+  }
+}

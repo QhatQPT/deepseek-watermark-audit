@@ -1,0 +1,17 @@
+observed frozen statistics (sum over suffixes): {'first': 0.017401, 'repeated': 0.097136, 'pooled': 0.058685}
+depth 30 mix 0.000: primary-test detection 0.005; median stat first 0.0004, repeated 0.0017, pooled -0.0003; P(first stat <= observed) 0.698
+depth 30 mix 0.005: primary-test detection 0.010; median stat first -0.0001, repeated 0.0022, pooled -0.0014; P(first stat <= observed) 0.682
+depth 30 mix 0.010: primary-test detection 0.018; median stat first 0.0015, repeated 0.0019, pooled -0.0004; P(first stat <= observed) 0.708
+depth 30 mix 0.020: primary-test detection 0.010; median stat first 0.0049, repeated 0.0032, pooled 0.0026; P(first stat <= observed) 0.650
+depth 30 mix 0.030: primary-test detection 0.025; median stat first 0.0061, repeated 0.0146, pooled 0.0098; P(first stat <= observed) 0.657
+depth 30 mix 0.050: primary-test detection 0.037; median stat first 0.0226, repeated 0.0346, pooled 0.0273; P(first stat <= observed) 0.443
+depth 30 mix 0.100: primary-test detection 0.403; median stat first 0.1053, repeated 0.1492, pooled 0.1165; P(first stat <= observed) 0.033
+depth 30 mix 0.250: primary-test detection 1.000; median stat first 0.6039, repeated 0.9080, pooled 0.7164; P(first stat <= observed) 0.000
+depth  8 mix 0.000: primary-test detection 0.013; median stat first 0.0015, repeated 0.0075, pooled 0.0001; P(first stat <= observed) 0.655
+depth  8 mix 0.005: primary-test detection 0.003; median stat first 0.0009, repeated -0.0000, pooled -0.0008; P(first stat <= observed) 0.710
+depth  8 mix 0.010: primary-test detection 0.007; median stat first 0.0013, repeated 0.0014, pooled 0.0008; P(first stat <= observed) 0.677
+depth  8 mix 0.020: primary-test detection 0.013; median stat first 0.0035, repeated 0.0039, pooled 0.0018; P(first stat <= observed) 0.670
+depth  8 mix 0.030: primary-test detection 0.013; median stat first 0.0090, repeated 0.0116, pooled 0.0099; P(first stat <= observed) 0.600
+depth  8 mix 0.050: primary-test detection 0.035; median stat first 0.0151, repeated 0.0217, pooled 0.0178; P(first stat <= observed) 0.515
+depth  8 mix 0.100: primary-test detection 0.185; median stat first 0.0601, repeated 0.0977, pooled 0.0785; P(first stat <= observed) 0.147
+depth  8 mix 0.250: primary-test detection 0.993; median stat first 0.4005, repeated 0.6243, pooled 0.4973; P(first stat <= observed) 0.000

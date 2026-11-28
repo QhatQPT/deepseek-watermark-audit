@@ -1,0 +1,29 @@
+DeepSeek base: real first-appearance distributions; 400 random keys per row; alpha 0.01
+  off                    frozen 0.020  interaction2route 0.022  official_interaction 0.468
+  synthid_d30            frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  synthid_d8             frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  synthid_d30_quarter    frozen 0.998  interaction2route 1.000  official_interaction 1.000
+  synthid_d8_quarter     frozen 0.995  interaction2route 1.000  official_interaction 1.000
+  synthid_d2             frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  synthid_d8_percell     frozen 0.015  interaction2route 0.028  official_interaction 0.045
+  synthid_d30_percell    frozen 0.005  interaction2route 0.005  official_interaction 0.015
+  kgw_2                  frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  kgw_1                  frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  kgw_0.5                frozen 0.980  interaction2route 0.970  official_interaction 1.000
+Reference: flat 25% base (high entropy)
+  off                    frozen 0.015  interaction2route 0.015  official_interaction 0.005
+  synthid_d8             frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  synthid_d8_quarter     frozen 1.000  interaction2route 1.000  official_interaction 1.000
+REAL two-route interaction-only test, first: p 0.1671
+REAL two-route interaction-only test, repeated: p 0.0379
+REAL two-route interaction-only test, histories pooled: p 0.0011
+Heterogeneous base (opener-specific), weaker configurations
+  off                    frozen 0.015  interaction2route 0.018  official_interaction 0.263
+  synthid_d8_quarter     frozen 0.983  interaction2route 0.978  official_interaction 1.000
+  synthid_d1             frozen 1.000  interaction2route 1.000  official_interaction 1.000
+  synthid_d1_quarter     frozen 0.265  interaction2route 0.282  official_interaction 0.873
+  kgw_0.25               frozen 0.253  interaction2route 0.240  official_interaction 0.850
+  kgw_0.1                frozen 0.020  interaction2route 0.033  official_interaction 0.375
+average base distribution over suffixes: [0.019 0.004 0.247 0.73 ]
+  depth 8: total-variation shift at a fixed context, median 0.260, 10th pct 0.104, 90th pct 0.635
+  depth 30: total-variation shift at a fixed context, median 0.270, 10th pct 0.270, 90th pct 0.753

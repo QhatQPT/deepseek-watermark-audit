@@ -1,0 +1,377 @@
+{
+  "n": 14080,
+  "qualification": {
+    "official/pilot": {
+      "recorded": 256,
+      "ok": 256,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 248,
+      "invalid_format": 8
+    },
+    "deepinfra/pilot": {
+      "recorded": 256,
+      "ok": 256,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 248,
+      "invalid_format": 8
+    },
+    "official/main": {
+      "recorded": 6144,
+      "ok": 6144,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 5891,
+      "invalid_format": 253
+    },
+    "deepinfra/main": {
+      "recorded": 6144,
+      "ok": 6144,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 5956,
+      "invalid_format": 188
+    },
+    "official/collision": {
+      "recorded": 512,
+      "ok": 512,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 512,
+      "valid": 512
+    },
+    "official/thinking": {
+      "recorded": 64,
+      "ok": 64,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 64,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 64
+    },
+    "official/long": {
+      "recorded": 64,
+      "ok": 64,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 11,
+      "valid": 64
+    },
+    "deepinfra/collision": {
+      "recorded": 512,
+      "ok": 512,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 512,
+      "valid": 512
+    },
+    "deepinfra/long": {
+      "recorded": 64,
+      "ok": 64,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 0,
+      "refusal": 0,
+      "max_tokens_finish": 9,
+      "valid": 64
+    },
+    "deepinfra/thinking": {
+      "recorded": 64,
+      "ok": 64,
+      "429_attempts": 0,
+      "duplicate_response_id": 0,
+      "reasoning_observed": 64,
+      "refusal": 0,
+      "max_tokens_finish": 0,
+      "valid": 64
+    }
+  },
+  "context": {
+    "official": {
+      "first": null,
+      "repeated": {
+        "effect": 0.00864734693866958,
+        "p": 0.015625,
+        "ci95": [
+          0.0030127180782260066,
+          0.014732983191514424
+        ]
+      },
+      "first_minus_repeated": null
+    },
+    "deepinfra": {
+      "first": {
+        "effect": 0.004571767808506539,
+        "p": 0.01220703125,
+        "ci95": [
+          0.0012374095995650286,
+          0.009342465845587499
+        ]
+      },
+      "repeated": {
+        "effect": 0.008857603517062967,
+        "p": 0.00146484375,
+        "ci95": [
+          0.004051141756574359,
+          0.014711587745494888
+        ]
+      },
+      "first_minus_repeated": {
+        "effect": -0.004285835708556428,
+        "p": 0.0498046875,
+        "ci95": [
+          -0.007635954129208276,
+          -0.000505376477688911
+        ]
+      }
+    },
+    "official_minus_deepinfra": {
+      "first": null,
+      "repeated": {
+        "effect": -0.00021025657839338633,
+        "p": 0.93017578125,
+        "ci95": [
+          -0.004109571955555222,
+          0.004160779283499925
+        ]
+      },
+      "history_interaction": null
+    }
+  },
+  "collisions": {
+    "topics": [
+      {
+        "n_available": [
+          128,
+          128
+        ],
+        "n_paired": 128,
+        "pairs": [
+          0,
+          0
+        ],
+        "matched_pairs": [
+          0,
+          0
+        ]
+      },
+      {
+        "n_available": [
+          128,
+          128
+        ],
+        "n_paired": 128,
+        "pairs": [
+          0,
+          0
+        ],
+        "matched_pairs": [
+          0,
+          0
+        ]
+      },
+      {
+        "n_available": [
+          128,
+          128
+        ],
+        "n_paired": 128,
+        "pairs": [
+          0,
+          0
+        ],
+        "matched_pairs": [
+          0,
+          0
+        ]
+      },
+      {
+        "n_available": [
+          128,
+          128
+        ],
+        "n_paired": 128,
+        "pairs": [
+          0,
+          0
+        ],
+        "matched_pairs": [
+          0,
+          0
+        ]
+      }
+    ],
+    "difference_in_matched_pairs": 0,
+    "p": 1.0
+  },
+  "unigram": {
+    "English": {
+      "effect": -0.0011225096023999804,
+      "complete_topics": 16,
+      "p": 0.792
+    },
+    "Chinese": {
+      "effect": 0.0011082384521206186,
+      "complete_topics": 16,
+      "p": 0.1495
+    }
+  },
+  "tests": {
+    "unigram_zh": {
+      "p": 0.1495,
+      "holm_p": 0.7474999999999999
+    },
+    "unigram_en": {
+      "p": 0.792,
+      "holm_p": 1
+    },
+    "context_first": {
+      "p": null,
+      "holm_p": null
+    },
+    "context_history": {
+      "p": null,
+      "holm_p": null
+    },
+    "prefix_collisions": {
+      "p": 1.0,
+      "holm_p": 1
+    }
+  },
+  "suffix_last_four_token_variants": {
+    "1": 1,
+    "7": 1,
+    "10": 1,
+    "4": 1,
+    "9": 1,
+    "11": 1,
+    "3": 1,
+    "2": 1,
+    "6": 1,
+    "5": 1,
+    "0": 1,
+    "8": 1
+  },
+  "short_choice_counts": {
+    "official/pilot/1": {
+      "ocean": 47,
+      "forest": 44,
+      "garden": 13,
+      "river": 22
+    },
+    "deepinfra/pilot/1": {
+      "forest": 49,
+      "river": 21,
+      "ocean": 43,
+      "garden": 12
+    },
+    "official/pilot/0": {
+      "river": 18,
+      "forest": 36,
+      "garden": 17,
+      "ocean": 51
+    },
+    "deepinfra/pilot/0": {
+      "ocean": 45,
+      "garden": 14,
+      "forest": 46,
+      "river": 18
+    },
+    "official/main/1": {
+      "forest": 1232,
+      "garden": 404,
+      "river": 406,
+      "ocean": 982
+    },
+    "official/main/0": {
+      "forest": 1165,
+      "ocean": 968,
+      "river": 391,
+      "garden": 343
+    },
+    "deepinfra/main/0": {
+      "ocean": 964,
+      "garden": 344,
+      "forest": 1229,
+      "river": 391
+    },
+    "deepinfra/main/1": {
+      "river": 423,
+      "ocean": 936,
+      "forest": 1239,
+      "garden": 430
+    },
+    "official/thinking/0": {
+      "forest": 17,
+      "garden": 1,
+      "ocean": 14
+    },
+    "official/thinking/1": {
+      "river": 2,
+      "forest": 17,
+      "ocean": 13
+    },
+    "deepinfra/thinking/0": {
+      "ocean": 17,
+      "forest": 14,
+      "garden": 1
+    },
+    "deepinfra/thinking/1": {
+      "forest": 18,
+      "ocean": 13,
+      "river": 1
+    }
+  },
+  "default_mode": {
+    "official": {
+      "forest": 34,
+      "river": 2,
+      "ocean": 27,
+      "garden": 1
+    },
+    "deepinfra": {
+      "ocean": 30,
+      "forest": 32,
+      "river": 1,
+      "garden": 1
+    }
+  },
+  "cost": {
+    "official": {
+      "prompt": 638910,
+      "completion": 179035,
+      "cached": 0,
+      "reported_dollars": 0,
+      "reported_cost_rows": 0,
+      "missing_usage": 0
+    },
+    "deepinfra": {
+      "prompt": 638910,
+      "completion": 185144,
+      "cached": 0,
+      "reported_dollars": 0.11704551600000093,
+      "reported_cost_rows": 7040,
+      "missing_usage": 0
+    }
+  }
+}

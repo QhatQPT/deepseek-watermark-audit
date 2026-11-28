@@ -1,0 +1,11 @@
+48-suffix pooled signal: total 0.0587 ; top-5 suffix share 0.88 ; positive terms 30 of 48
+  leave-one-suffix-out p (sign-flip): max 0.0386, median 0.0202
+  history 0: mean |official - deepinfra| per suffix & word 0.0184; owl share official 0.740 vs deepinfra 0.728
+  history 1: mean |official - deepinfra| per suffix & word 0.0229; owl share official 0.585 vs deepinfra 0.591
+12-suffix run: observed pooled stat -0.00082; null 99th pct 0.02868
+  depth 30 mix 0.05: detection at alpha 0.01 0.187; median stat 0.01530
+  depth 30 mix 0.10: detection at alpha 0.01 0.943; median stat 0.06583
+  depth 30 mix 0.25: detection at alpha 0.01 1.000; median stat 0.41398
+  depth 8 mix 0.05: detection at alpha 0.01 0.083; median stat 0.00799
+  depth 8 mix 0.10: detection at alpha 0.01 0.553; median stat 0.03153
+  depth 8 mix 0.25: detection at alpha 0.01 1.000; median stat 0.20133

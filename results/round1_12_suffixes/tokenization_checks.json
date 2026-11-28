@@ -1,0 +1,98 @@
+[
+  {
+    "context_tokens": 1,
+    "condition": "first",
+    "in_prompt": 16,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 1,
+    "condition": "repeated",
+    "in_prompt": 96,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 2,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 2,
+    "condition": "repeated",
+    "in_prompt": 96,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 3,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 3,
+    "condition": "repeated",
+    "in_prompt": 96,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 4,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 4,
+    "condition": "repeated",
+    "in_prompt": 96,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 5,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 5,
+    "condition": "repeated",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 6,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 6,
+    "condition": "repeated",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 7,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 7,
+    "condition": "repeated",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 8,
+    "condition": "first",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  },
+  {
+    "context_tokens": 8,
+    "condition": "repeated",
+    "in_prompt": 0,
+    "different_probe_cells": 96
+  }
+]

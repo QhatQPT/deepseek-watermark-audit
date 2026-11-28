@@ -1,0 +1,28 @@
+{
+  "scrubbing": {
+    "removed_record_fields": [
+      "response_id",
+      "time"
+    ],
+    "removed_usage_fields": [
+      "is_byok"
+    ],
+    "note": "Local file paths replaced; tokenizer.json not redistributed."
+  },
+  "files": {
+    "data/round1_12_suffixes/samples.jsonl.gz": {
+      "records": 14080,
+      "sha256_uncompressed": "25d7e79b534f9f437618357d058a8bb05045eb85f3cde7b151eef1cf290eff18"
+    },
+    "data/round1_12_suffixes/design.json.gz": {
+      "sha256_uncompressed": "b47122382b4858977452446dbd609664f0da9c9b9cc0a0d297c8b04bfca02a6e"
+    },
+    "data/round2_48_suffixes/samples.jsonl.gz": {
+      "records": 49152,
+      "sha256_uncompressed": "bb85a345b0bfddddf583f4c214f47077e493b536ada4cdd95f944df6b1165a07"
+    },
+    "data/round2_48_suffixes/design.json.gz": {
+      "sha256_uncompressed": "51b5137cfd4bc5bc871d52af462b77e39899798270d63295c2774deb03a50fd7"
+    }
+  }
+}

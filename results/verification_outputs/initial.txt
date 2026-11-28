@@ -1,0 +1,6 @@
+valid per route [5891, 5956]
+word shares official [0.135 0.127 0.407 0.331] deepinfra [0.137 0.13  0.414 0.319]
+paired prompts (both routes valid) 5746
+  first    observed -0.005034 null mean +0.000188 one-sided p 0.6353
+  repeated observed -0.014000 null mean +0.000016 one-sided p 0.8560
+  pooled   observed -0.002169 null mean -0.000124 one-sided p 0.6243

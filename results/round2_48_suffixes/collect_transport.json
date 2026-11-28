@@ -1,0 +1,23 @@
+{
+  "stage": "collect",
+  "elapsed_seconds": 556.1372123000037,
+  "peak_in_flight": 9884,
+  "starting_concurrency": 300,
+  "adaptive": true,
+  "peak_by_route": {
+    "official": 2500,
+    "deepinfra": 7384
+  },
+  "recorded_total": 49152,
+  "stopped_routes": {},
+  "new_responses": {
+    "official/ok": 24154,
+    "deepinfra/ok": 24281,
+    "official/transport": 166,
+    "deepinfra/transport": 39
+  },
+  "rate_limit_responses": {
+    "official": 359,
+    "deepinfra": 0
+  }
+}

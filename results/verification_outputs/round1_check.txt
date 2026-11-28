@@ -1,0 +1,7 @@
+paired prompts 5746; observed pooled stat -0.00082; null 99th pct 0.03154; P(stat <= observed | no watermark) 0.476
+  depth 30 mix 0.050: detection 0.150; P(stat <= observed) 0.134; ratio to no-watermark 0.28
+  depth 30 mix 0.075: detection 0.609; P(stat <= observed) 0.016; ratio to no-watermark 0.03
+  depth 30 mix 0.100: detection 0.924; P(stat <= observed) 0.001; ratio to no-watermark 0.00
+  depth  8 mix 0.050: detection 0.046; P(stat <= observed) 0.231; ratio to no-watermark 0.49
+  depth  8 mix 0.075: detection 0.205; P(stat <= observed) 0.094; ratio to no-watermark 0.20
+  depth  8 mix 0.100: detection 0.534; P(stat <= observed) 0.030; ratio to no-watermark 0.06

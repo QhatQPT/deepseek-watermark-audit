@@ -1,0 +1,21 @@
+{
+  "stage": "smoke",
+  "elapsed_seconds": 7.623371699999552,
+  "peak_in_flight": 64,
+  "starting_concurrency": 64,
+  "adaptive": false,
+  "peak_by_route": {
+    "official": 34,
+    "deepinfra": 46
+  },
+  "recorded_total": 512,
+  "stopped_routes": {},
+  "new_responses": {
+    "official/ok": 256,
+    "deepinfra/ok": 256
+  },
+  "rate_limit_responses": {
+    "official": 0,
+    "deepinfra": 0
+  }
+}

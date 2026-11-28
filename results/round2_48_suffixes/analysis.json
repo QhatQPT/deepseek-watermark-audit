@@ -1,0 +1,20 @@
+{
+  "recorded": 49152,
+  "valid_by_route": [
+    24409,
+    24526
+  ],
+  "minimum_valid_per_order": 6,
+  "cells_below_minimum_by_history": [
+    0,
+    0
+  ],
+  "primary_quality_gate": true,
+  "first": {
+    "effect": 0.00036252779394771147,
+    "p": 0.2426
+  },
+  "repeated": {
+    "effect": 0.0020236595958268563
+  }
+}
